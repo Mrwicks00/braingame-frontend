@@ -1,0 +1,47 @@
+/* BrainGame Global Styles */
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  
+  /* Brand Colors */
+  --primary: #7c3aed; /* Violet-600 */
+  --primary-hover: #6d28d9;
+  --primary-foreground: #ffffff;
+  
+  --secondary: #27272a;
+  --secondary-foreground: #ffffff;
+  
+  --accent: #d946ef; /* Fuchsia-500 */
+  
+  --card: #18181b;
+  --card-border: #27272a;
+  
+  --input-bg: #27272a;
+  --input-border: #3f3f46;
+  
+  --radius: 0.75rem;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--secondary);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
